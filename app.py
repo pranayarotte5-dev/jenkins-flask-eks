@@ -5,16 +5,18 @@ app = Flask(__name__)
 @app.route("/")
 def home():
     return jsonify({
-        "message": "Welcome to my Flask DevOps project!",
+        "message": "Welcome to my Flask DevOps project - Version 2!",
         "application": "Flask",
         "environment": "AWS EKS",
+        "version": "2",
         "status": "Running"
     })
 
 @app.route("/health")
 def health():
     return jsonify({
-        "status": "healthy"
+        "status": "healthy",
+        "version": "2"
     }), 200
 
 if __name__ == "__main__":
